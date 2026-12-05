@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main-push
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -35,4 +39,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update contribution snake SVGs [skip ci]"
+          git pull --rebase origin main
           git push

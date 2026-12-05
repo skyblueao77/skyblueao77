@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main-push
+  cancel-in-progress: false
+
 jobs:
   update-readme-with-blog:
     runs-on: ubuntu-latest
