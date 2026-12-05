@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210"
+  viewBox="0 0 840 210" role="img"
+  aria-label="skyblueao77 — Civil Engineering × Python, TypeScript, GIS &amp; Rust">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="contourGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="839" height="209" rx="12" />
+    </clipPath>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        fill: #e6edf3;
+        letter-spacing: -0.5px;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #58a6ff;
+      }
+      .tagline {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 12.5px;
+        fill: #8b949e;
+      }
+      .badge-text {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #58a6ff;
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.45; r: 3; }
+        50% { opacity: 1; r: 4.5; }
+      }
+      .wave-anim-1 { animation: floatSlow 7s ease-in-out infinite; }
+      .wave-anim-2 { animation: floatSlow 9s ease-in-out infinite reverse; }
+      .node-pulse { animation: pulseNode 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="840" height="210" fill="url(#bgGrad)" />
+    <g><line x1="40" y1="0" x2="40" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="80" y1="0" x2="80" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="120" y1="0" x2="120" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="160" y1="0" x2="160" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="200" y1="0" x2="200" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="240" y1="0" x2="240" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="280" y1="0" x2="280" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="320" y1="0" x2="320" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="360" y1="0" x2="360" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="400" y1="0" x2="400" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="440" y1="0" x2="440" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="480" y1="0" x2="480" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="520" y1="0" x2="520" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="560" y1="0" x2="560" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="600" y1="0" x2="600" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="640" y1="0" x2="640" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="680" y1="0" x2="680" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="720" y1="0" x2="720" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="760" y1="0" x2="760" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="800" y1="0" x2="800" y2="210" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="0" y1="35" x2="840" y2="35" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="0" y1="70" x2="840" y2="70" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="0" y1="105" x2="840" y2="105" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="0" y1="140" x2="840" y2="140" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /><line x1="0" y1="175" x2="840" y2="175" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.32" /></g>
+
+    <!-- Topographic contour lines (GIS / Civil Engineering motif) -->
+    <path d="M 440,39.0 L 456,42.5 L 472,44.7 L 488,45.4 L 504,45.0 L 520,43.7 L 536,42.1 L 552,40.5 L 568,39.0 L 584,37.8 L 600,36.7 L 616,35.7 L 632,34.4 L 648,32.7 L 664,30.3 L 680,27.3 L 696,23.8 L 712,20.3 L 728,17.1 L 744,14.9 L 760,14.0 L 776,14.9 L 792,17.6 L 808,22.2 L 824,28.1 L 840,34.8" fill="none" stroke="url(#contourGrad)" stroke-width="1.2" stroke-opacity="0.28" />
+    <path d="M 440,65.1 L 456,68.6 L 472,70.0 L 488,69.5 L 504,67.1 L 520,63.5 L 536,59.1 L 552,54.5 L 568,50.4 L 584,47.0 L 600,44.5 L 616,42.9 L 632,42.1 L 648,41.7 L 664,41.5 L 680,41.2 L 696,40.8 L 712,40.3 L 728,39.8 L 744,39.7 L 760,40.3 L 776,41.8 L 792,44.5 L 808,48.3 L 824,53.0 L 840,58.1" fill="none" stroke="url(#contourGrad)" stroke-width="1.2" stroke-opacity="0.25" />
+    <path d="M 440,88.0 L 456,90.6 L 472,90.7 L 488,88.6 L 504,84.5 L 520,78.8 L 536,72.4 L 552,66.0 L 568,60.3 L 584,55.8 L 600,53.0 L 616,51.8 L 632,52.3 L 648,53.9 L 664,56.4 L 680,59.2 L 696,61.9 L 712,64.2 L 728,66.1 L 744,67.6 L 760,68.9 L 776,70.1 L 792,71.7 L 808,73.5 L 824,75.8 L 840,78.3" fill="none" stroke="url(#contourGrad)" stroke-width="1.2" stroke-opacity="0.21" />
+    <path d="M 440,106.3 L 456,107.3 L 472,106.1 L 488,102.8 L 504,97.6 L 520,91.0 L 536,83.9 L 552,77.0 L 568,71.0 L 584,66.8 L 600,64.6 L 616,64.7 L 632,66.8 L 648,70.7 L 664,75.6 L 680,81.0 L 696,86.2 L 712,90.6 L 728,94.0 L 744,96.1 L 760,97.1 L 776,97.1 L 792,96.5 L 808,95.7 L 824,94.9 L 840,94.2" fill="none" stroke="url(#contourGrad)" stroke-width="1.2" stroke-opacity="0.18" />
+    <path d="M 440,119.5 L 456,119.0 L 472,117.0 L 488,113.4 L 504,108.3 L 520,102.2 L 536,95.9 L 552,89.9 L 568,85.0 L 584,82.0 L 600,81.1 L 616,82.6 L 632,86.4 L 648,91.8 L 664,98.4 L 680,105.3 L 696,111.8 L 712,117.1 L 728,120.7 L 744,122.5 L 760,122.3 L 776,120.5 L 792,117.4 L 808,113.8 L 824,109.9 L 840,106.4" fill="none" stroke="url(#contourGrad)" stroke-width="1.2" stroke-opacity="0.14" />
+    <circle cx="632" cy="72" r="3" fill="#58a6ff" class="node-pulse" />
+    <circle cx="728" cy="96" r="3" fill="#3fb950" class="node-pulse" />
+    <circle cx="548" cy="110" r="3" fill="#58a6ff" class="node-pulse" />
+
+    <!-- Hydrological waves -->
+    <path d="M 0,166.0 L 0,166.0 L 12,167.6 L 24,169.2 L 36,170.6 L 48,171.9 L 60,173.0 L 72,173.9 L 84,174.6 L 96,174.9 L 108,175.0 L 120,174.8 L 132,174.3 L 144,173.5 L 156,172.5 L 168,171.3 L 180,169.9 L 192,168.4 L 204,166.8 L 216,165.2 L 228,163.6 L 240,162.1 L 252,160.7 L 264,159.5 L 276,158.5 L 288,157.7 L 300,157.2 L 312,157.0 L 324,157.1 L 336,157.4 L 348,158.1 L 360,159.0 L 372,160.1 L 384,161.4 L 396,162.8 L 408,164.4 L 420,166.0 L 432,167.6 L 444,169.2 L 456,170.6 L 468,171.9 L 480,173.0 L 492,173.9 L 504,174.6 L 516,174.9 L 528,175.0 L 540,174.8 L 552,174.3 L 564,173.5 L 576,172.5 L 588,171.3 L 600,169.9 L 612,168.4 L 624,166.8 L 636,165.2 L 648,163.6 L 660,162.1 L 672,160.7 L 684,159.5 L 696,158.5 L 708,157.7 L 720,157.2 L 732,157.0 L 744,157.1 L 756,157.4 L 768,158.1 L 780,159.0 L 792,160.1 L 804,161.4 L 816,162.8 L 828,164.4 L 840,166.0 L 840,210 L 0,210 Z" fill="#58a6ff" fill-opacity="0.09" class="wave-anim-1" />
+    <path d="M 0,178.0 L 0,184.9 L 12,185.0 L 24,184.7 L 36,184.1 L 48,183.2 L 60,182.1 L 72,180.7 L 84,179.2 L 96,177.6 L 108,176.1 L 120,174.6 L 132,173.3 L 144,172.3 L 156,171.5 L 168,171.1 L 180,171.0 L 192,171.3 L 204,171.9 L 216,172.8 L 228,173.9 L 240,175.3 L 252,176.8 L 264,178.4 L 276,179.9 L 288,181.4 L 300,182.7 L 312,183.7 L 324,184.5 L 336,184.9 L 348,185.0 L 360,184.7 L 372,184.1 L 384,183.2 L 396,182.1 L 408,180.7 L 420,179.2 L 432,177.6 L 444,176.1 L 456,174.6 L 468,173.3 L 480,172.3 L 492,171.5 L 504,171.1 L 516,171.0 L 528,171.3 L 540,171.9 L 552,172.8 L 564,173.9 L 576,175.3 L 588,176.8 L 600,178.4 L 612,179.9 L 624,181.4 L 636,182.7 L 648,183.7 L 660,184.5 L 672,184.9 L 684,185.0 L 696,184.7 L 708,184.1 L 720,183.2 L 732,182.1 L 744,180.7 L 756,179.2 L 768,177.6 L 780,176.1 L 792,174.6 L 804,173.3 L 816,172.3 L 828,171.5 L 840,171.1 L 840,210 L 0,210 Z" fill="#3fb950" fill-opacity="0.08" class="wave-anim-2" />
+
+    <!-- Header content -->
+    <g transform="translate(36, 42)">
+      <rect x="0" y="0" width="166" height="22" rx="11"
+        fill="#1f6feb33" stroke="#58a6ff" stroke-opacity="0.35" />
+      <text x="12" y="15" class="badge-text">CIVIL ENG × SOFTWARE</text>
+
+      <text x="0" y="64" class="title">skyblueao77</text>
+      <text x="0" y="92" class="subtitle">
+        Civil Engineering × Python, TypeScript, GIS &amp; Rust
+      </text>
+      <text x="0" y="118" class="tagline">
+        Numerical Simulation  •  GeoAI &amp; Disaster GIS  •  Interactive Learning Tools
+      </text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="209" rx="12"
+    fill="none" stroke="#30363d" />
+</svg>

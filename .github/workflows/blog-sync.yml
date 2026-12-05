@@ -1,0 +1,25 @@
+name: Latest Blog Posts Sync
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Pull latest Zenn & Qiita posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://zenn.dev/skyblueao77/feed,https://qiita.com/skyblueao77/feed"
+          max_post_count: 5
+          commit_message: "chore: update latest articles from Zenn & Qiita [skip ci]"
