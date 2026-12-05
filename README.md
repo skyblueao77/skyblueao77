@@ -94,6 +94,10 @@
 ### 📝 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話](https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff)
+- [土木のためのPython入門⑧ 単純梁をPythonで解析してみよう](https://qiita.com/skyblueao77/items/cd31c475fdbf9d5a80f6)
+- [土木のためのPython入門⑦ GeoPandas入門編](https://qiita.com/skyblueao77/items/3b64dff2020415332445)
+- [【連載一覧】土木のためのPython入門](https://qiita.com/skyblueao77/items/ea31e9890f6368b25e19)
 <!-- BLOG-POST-LIST:END -->
 
 ---
