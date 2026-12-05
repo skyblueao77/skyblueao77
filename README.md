@@ -57,15 +57,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,rust,react,vite,tailwind,pytorch,linux&theme=dark&perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,rust,react,vite,tailwind,pytorch,linux&theme=light&perline=8" />
-    <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=python,ts,rust,react,vite,tailwind,pytorch,linux&theme=light&perline=8" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,githubactions,vscode,nodejs,express,firebase,bash,fortran&theme=dark&perline=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,githubactions,vscode,nodejs,express,firebase,bash,fortran&theme=light&perline=8" />
-    <img alt="Tools and Ecosystem" src="https://skillicons.dev/icons?i=git,githubactions,vscode,nodejs,express,firebase,bash,fortran&theme=light&perline=8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Crust%2Creact%2Cvite%2Ctailwind%2Cpytorch%2Clinux%2Cgit%2Cgithubactions%2Cvscode%2Cnodejs%2Cexpress%2Cfirebase%2Cbash%2Cfortran&theme=dark&perline=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Crust%2Creact%2Cvite%2Ctailwind%2Cpytorch%2Clinux%2Cgit%2Cgithubactions%2Cvscode%2Cnodejs%2Cexpress%2Cfirebase%2Cbash%2Cfortran&theme=light&perline=8" />
+    <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=python%2Cts%2Crust%2Creact%2Cvite%2Ctailwind%2Cpytorch%2Clinux%2Cgit%2Cgithubactions%2Cvscode%2Cnodejs%2Cexpress%2Cfirebase%2Cbash%2Cfortran&theme=light&perline=8" />
   </picture>
 </p>
 
