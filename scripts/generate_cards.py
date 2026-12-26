@@ -58,7 +58,7 @@ query($login: String!) {
       totalIssueContributions
       totalRepositoryContributions
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+    repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) {
       totalCount
       nodes {
         name
@@ -168,30 +168,18 @@ def fetch_profile_stats() -> ProfileStats:
             top_languages=top_languages,
         )
 
-    return ProfileStats(
-        total_contributions=723,
-        commits=366,
-        pull_requests=117,
-        issues=22,
-        repositories=10,
-        stars=2,
-        top_languages=[
-            ("TypeScript", "#3178c6", 51.4),
-            ("Jupyter Notebook", "#DA5B0B", 28.4),
-            ("JavaScript", "#f1e05a", 15.1),
-            ("Python", "#3572A5", 5.4),
-            ("Rust", "#dea584", 0.5),
-        ],
-    )
+    raise RuntimeError("Failed to fetch live GitHub profile statistics via GraphQL API or gh CLI.")
 
 
-def _wave_path(width: int, y_base: float, amp: float, freq: float, phase: float) -> str:
+def _wave_path(
+    width: int, height: int, y_base: float, amp: float, freq: float, phase: float
+) -> str:
     points = []
     step = 12
     for x in range(0, width + step, step):
         y = y_base + amp * math.sin(2 * math.pi * freq * (x / width) + phase)
         points.append(f"{x},{y:.1f}")
-    return f"M 0,{y_base:.1f} L " + " L ".join(points) + f" L {width},210 L 0,210 Z"
+    return f"M 0,{y_base:.1f} L " + " L ".join(points) + f" L {width},{height} L 0,{height} Z"
 
 
 def _contour_lines(width: int) -> str:
@@ -216,14 +204,16 @@ def _contour_lines(width: int) -> str:
 
 
 SANS_FONT = (
-    '-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif'
+    '-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans JP", '
+    '"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", '
+    "Helvetica, Arial, sans-serif"
 )
 MONO_FONT = 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace'
 
 
 def render_hero_svg(theme_name: str) -> str:
     t = THEMES[theme_name]
-    width, height = 840, 210
+    width, height = 840, 224
 
     grid_lines = []
     for x in range(40, width, 40):
@@ -237,13 +227,13 @@ def render_hero_svg(theme_name: str) -> str:
             f'stroke="{t["grid"]}" stroke-width="0.6" stroke-opacity="0.32" />'
         )
 
-    wave1 = _wave_path(width, 166, 9, 2.0, 0.0)
-    wave2 = _wave_path(width, 178, 7, 2.5, 1.4)
+    wave1 = _wave_path(width, height, 184, 9, 2.0, 0.0)
+    wave2 = _wave_path(width, height, 196, 7, 2.5, 1.4)
     contours = _contour_lines(width)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"
   viewBox="0 0 {width} {height}" role="img"
-  aria-label="skyblueao77 — Civil Engineering × Python, TypeScript, GIS &amp; Rust">
+  aria-label="skyblueao77 — Civil Engineering × Software, AI &amp; GIS">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t["bg_start"]}" />
@@ -272,12 +262,17 @@ def render_hero_svg(theme_name: str) -> str:
       }}
       .tagline {{
         font-family: {MONO_FONT};
-        font-size: 12.5px;
+        font-size: 12px;
+        fill: {t["text_secondary"]};
+      }}
+      .tagline-ja {{
+        font-family: {SANS_FONT};
+        font-size: 12px;
         fill: {t["text_secondary"]};
       }}
       .badge-text {{
         font-family: {MONO_FONT};
-        font-size: 11px;
+        font-size: 10.5px;
         font-weight: 600;
         fill: {t["accent"]};
       }}
@@ -292,6 +287,9 @@ def render_hero_svg(theme_name: str) -> str:
       .wave-anim-1 {{ animation: floatSlow 7s ease-in-out infinite; }}
       .wave-anim-2 {{ animation: floatSlow 9s ease-in-out infinite reverse; }}
       .node-pulse {{ animation: pulseNode 3.6s ease-in-out infinite; }}
+      @media (prefers-reduced-motion: reduce) {{
+        .wave-anim-1, .wave-anim-2, .node-pulse {{ animation: none; }}
+      }}
     </style>
   </defs>
 
@@ -310,17 +308,20 @@ def render_hero_svg(theme_name: str) -> str:
     <path d="{wave2}" fill="{t["wave_2"]}" fill-opacity="0.08" class="wave-anim-2" />
 
     <!-- Header content -->
-    <g transform="translate(36, 42)">
-      <rect x="0" y="0" width="166" height="22" rx="11"
+    <g transform="translate(36, 34)">
+      <rect x="0" y="0" width="292" height="22" rx="11"
         fill="{t["accent_soft"]}" stroke="{t["accent"]}" stroke-opacity="0.35" />
-      <text x="12" y="15" class="badge-text">CIVIL ENG × SOFTWARE</text>
+      <text x="12" y="15" class="badge-text">CIVIL ENGINEERING × SOFTWARE · AI · GIS</text>
 
-      <text x="0" y="64" class="title">skyblueao77</text>
-      <text x="0" y="92" class="subtitle">
-        Civil Engineering × Python, TypeScript, GIS &amp; Rust
+      <text x="0" y="60" class="title">skyblueao77</text>
+      <text x="0" y="88" class="subtitle">
+        Civil Engineering × Python, TypeScript, GeoAI &amp; Rust
       </text>
-      <text x="0" y="118" class="tagline">
-        Numerical Simulation  •  GeoAI &amp; Disaster GIS  •  Interactive Learning Tools
+      <text x="0" y="114" class="tagline">
+        Numerical Simulation  •  GeoAI &amp; Disaster GIS  •  Interactive Learning Systems
+      </text>
+      <text x="0" y="136" class="tagline-ja">
+        土木工学 × 数値シミュレーション・防災GIS / GeoAI・インタラクティブ学習基盤
       </text>
     </g>
   </g>
@@ -340,7 +341,7 @@ def render_stats_svg(theme_name: str, stats: ProfileStats) -> str:
         ("Commits", f"{stats.commits:,}"),
         ("Pull Requests", f"{stats.pull_requests:,}"),
         ("Issues", f"{stats.issues:,}"),
-        ("Repositories", f"{stats.repositories:,}"),
+        ("Public Repos", f"{stats.repositories:,}"),
         ("Stars Earned", f"{stats.stars:,}"),
     ]
 
@@ -360,12 +361,18 @@ def render_stats_svg(theme_name: str, stats: ProfileStats) -> str:
     bar_w = 372
     bar_h = 10
 
+    visible_langs = [(name, color, pct) for name, color, pct in stats.top_languages if pct > 0]
+    raw_widths = [max((pct / 100.0) * bar_w, 2.0) for _, _, pct in visible_langs]
+    raw_total = sum(raw_widths) or 1.0
+    norm_widths = [(w / raw_total) * bar_w for w in raw_widths]
+
     bar_segments = []
     cur_x = float(bar_x)
-    for name, color, pct in stats.top_languages:
-        seg_w = (pct / 100.0) * bar_w
-        if seg_w < 1.5:
-            continue
+    for idx, ((name, color, pct), norm_w) in enumerate(
+        zip(visible_langs, norm_widths, strict=True)
+    ):
+        seg_w = (bar_x + bar_w - cur_x) if idx == len(visible_langs) - 1 else round(norm_w, 1)
+        seg_w = max(seg_w, 0.0)
         bar_segments.append(
             f'<rect x="{cur_x:.1f}" y="{bar_y}" width="{seg_w:.1f}" height="{bar_h}" '
             f'fill="{escape(color)}" ><title>{escape(name)}: {pct:.1f}%</title></rect>'
@@ -428,11 +435,11 @@ def render_stats_svg(theme_name: str, stats: ProfileStats) -> str:
   <line x1="412" y1="20" x2="412" y2="{height - 20}" stroke="{t["border"]}" stroke-width="1" />
 
   <!-- Left column: GitHub Activity -->
-  <text x="28" y="36" class="card-title">GitHub Activity</text>
+  <text x="28" y="36" class="card-title">GitHub Activity / 活動実績</text>
   {"".join(metric_items)}
 
   <!-- Right column: Top Languages -->
-  <text x="436" y="36" class="card-title">Top Languages (Owned Repositories)</text>
+  <text x="436" y="36" class="card-title">Top Languages / 主要言語 (Public)</text>
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" fill="{t["bar_bg"]}" />
   <g clip-path="url(#barClip)">
     {"".join(bar_segments)}
