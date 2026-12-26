@@ -43,7 +43,7 @@
 
   <!-- Left column: GitHub Activity -->
   <text x="28" y="36" class="card-title">GitHub Activity / 活動実績</text>
-  <text x="28" y="66" class="metric-label">Contributions (1y)</text><text x="28" y="84" class="metric-value">856</text><text x="214" y="66" class="metric-label">Commits</text><text x="214" y="84" class="metric-value">424</text><text x="28" y="106" class="metric-label">Pull Requests</text><text x="28" y="124" class="metric-value">179</text><text x="214" y="106" class="metric-label">Issues</text><text x="214" y="124" class="metric-value">25</text><text x="28" y="146" class="metric-label">Public Repos</text><text x="28" y="164" class="metric-value">9</text><text x="214" y="146" class="metric-label">Stars Earned</text><text x="214" y="164" class="metric-value">2</text>
+  <text x="28" y="66" class="metric-label">Contributions (1y)</text><text x="28" y="84" class="metric-value">857</text><text x="214" y="66" class="metric-label">Commits</text><text x="214" y="84" class="metric-value">425</text><text x="28" y="106" class="metric-label">Pull Requests</text><text x="28" y="124" class="metric-value">179</text><text x="214" y="106" class="metric-label">Issues</text><text x="214" y="124" class="metric-value">25</text><text x="28" y="146" class="metric-label">Public Repos</text><text x="28" y="164" class="metric-value">9</text><text x="214" y="146" class="metric-label">Stars Earned</text><text x="214" y="164" class="metric-value">2</text>
 
   <!-- Right column: Top Languages -->
   <text x="436" y="36" class="card-title">Top Languages / 主要言語 (Public)</text>
